@@ -1,0 +1,35 @@
+body {
+    
+    background-color:ff8d00;
+    
+     h1 {font-family: bebas-neue-pro-expanded, sans-serif; 
+        font-style: extrabold; 
+        font-size:200px;
+        
+        line-height: 150px;
+        letter-spacing: -0.04em;
+    } 
+    
+    h2 {
+        font-family:neue-kabel, sans-serif; 
+        font-style: medium; 
+        font-size: 24px;
+    }
+
+    p {font-family:neue-haas-grotesk-display, sans-serif; 
+        font-style: medium; 
+        font-size: 18px;
+    }
+    
+    div.box{
+        margin-top: 32px;
+        margin-left:32px;
+        margin-bottom: 16px;
+        
+    }
+}
+
+
+    
+    
+    
